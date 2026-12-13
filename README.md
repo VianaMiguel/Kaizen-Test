@@ -82,9 +82,9 @@ Grave a tela (~30–60 s) mostrando, nesta ordem:
 
 Dicas: use o domínio real do site no vídeo, mantenha o escopo `user.info.basic` legível na tela e não adicione produtos/scopes que não aparecem no vídeo.
 
-## Gerar o ícone 1024x1024
+## Ícone 1024x1024
 
-O `assets/favicon.svg` é vetorial. Para virar PNG 1024x1024, abra o SVG no navegador e use a ferramenta de screenshot, ou use qualquer conversor SVG→PNG (por exemplo, `https://convertio.co/svg-png/`). Salve como `app-icon.png` (≤ 5 MB).
+O arquivo pronto para upload está em `assets/app-icon.png` (1024x1024, ~34 KB, fundo preto com o logo do TikTok em branco/ciano/vermelho). O source vetorial está em `assets/app-icon.svg` e o favicon do site em `assets/favicon.svg`.
 
 ## Observação importante
 
