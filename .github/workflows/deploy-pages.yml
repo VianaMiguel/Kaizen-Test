@@ -30,7 +30,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir -p public
-          cp index.html authorize.html app.html terms.html privacy.html public/
+          cp *.html *.txt public/
           cp -r css js assets public/
           cp assets/favicon.svg public/favicon.svg
 
