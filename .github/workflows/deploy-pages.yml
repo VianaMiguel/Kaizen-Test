@@ -31,7 +31,7 @@ jobs:
         run: |
           mkdir -p public
           cp *.html *.txt public/
-          cp -r css js assets public/
+          cp -r css js assets callback public/
           cp assets/favicon.svg public/favicon.svg
 
       - name: Upload artifact

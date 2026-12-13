@@ -9,6 +9,7 @@ Site estático de demonstração pronto para hospedar e submeter como app na Tik
 | `index.html` | Landing page do produto |
 | `authorize.html` | Tela de autorização (sandbox) que demonstra o Login Kit |
 | `app.html` | Dashboard onde a integração é "usada" |
+| `callback/index.html` | Redirect URI do OAuth (`/callback`) |
 | `terms.html` | Termos de Serviço (URL para o formulário) |
 | `privacy.html` | Política de Privacidade (URL para o formulário) |
 | `css/styles.css` | Visual compartilhado |
@@ -54,6 +55,7 @@ Use estes valores (copie e cole, ajustando o domínio se necessário):
 - **Platforms:** marque apenas `Web` (desmarque Desktop, Android e iOS se não houver apps nessas plataformas — isso evita atraso na revisão).
 - **Products:** adicione `Login Kit`.
 - **Scopes:** adicione somente `user.info.basic`.
+- **Redirect URI / Callback URL:** `https://vianamiguel.github.io/Kaizen-Test/callback` (página em `callback/index.html`).
 - **App review — descrição (campo de 1000 caracteres):**
 
 ```
@@ -69,9 +71,11 @@ The dashboard demonstrates where the integration is used: it displays the connec
 This is a sandbox demonstration for review purposes. No real user data is collected or stored. Only Login Kit and the user.info.basic scope are used; no other products or scopes were added.
 ```
 
-## Roteiro do vídeo demo (end-to-end)
+## Vídeo demo (end-to-end)
 
-Grave a tela (~30–60 s) mostrando, nesta ordem:
+O vídeo pronto para upload está em `demo-video/kaizen-tiktok-demo.mp4` (36 s, 1920x1080, 30 fps, MP4/H.264 com AAC, ~1 MB). Ele mostra, em sequência, a landing page com a URL pública, o clique em “Conectar com TikTok”, a tela de autorização sandbox com o escopo `user.info.basic`, o clique em “Autorizar” e o dashboard com a conta TikTok conectada.
+
+Roteiro usado (~30–60 s), caso queira regravar:
 
 1. Abra `https://vianamiguel.github.io/Kaizen-Test/` — mostre a landing e o nome "Kaizen Hub Test".
 2. Clique em **Conectar com TikTok** — mostre a tela `authorize.html` com o app "Kaizen Hub Test", a tag **AMBIENTE SANDBOX** e a permissão `user.info.basic` visível.
